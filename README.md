@@ -1,6 +1,4 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
-## AIM:
+# Ex. No.6.1  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
 ### To simulate the Pre Processing for 3D printing.
 
 ## REQUIREMENTS:
@@ -39,14 +37,18 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+<img width="1599" height="808" alt="WhatsApp Image 2026-12-02 at 11 24 40 PM (7)" src="https://github.com/user-attachments/assets/d9cf4876-e410-4716-86ca-45e548d97200" />
+<img width="1600" height="805" alt="WhatsApp Image 2026-12-02 at 11 24 40 PM (6)" src="https://github.com/user-attachments/assets/2ba30e36-e3dc-423b-bae2-7686f936d3bb" />
+<img width="1600" height="805" alt="WhatsApp Image 2026-12-02 at 11 24 40 PM (5)" src="https://github.com/user-attachments/assets/d69d3881-7d41-40dd-9755-a52f6d627fae" />
+<img width="1599" height="818" alt="WhatsApp Image 2026-12-02 at 11 24 40 PM (2)" src="https://github.com/user-attachments/assets/a950a65f-c4cb-4b25-afa2-345017ec847b" />
+<img width="1600" height="814" alt="WhatsApp Image 2026-12-02 at 11 24 40 PM (1)" src="https://github.com/user-attachments/assets/ae1ef50c-c77f-40db-a1f8-a84394d2f8cb" />
+<img width="1600" height="807" alt="WhatsApp Image 2026-12-02 at 11 24 40 PM" src="https://github.com/user-attachments/assets/4c7d38c8-063c-456b-a373-7099fda3767a" />
+
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name: Tharun Sivanandam S
+### Register Number: 26015155
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
